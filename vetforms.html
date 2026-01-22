@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinarian Appointment Form</title>
+</head>
+<body>
+    <h2>Veterinarian Appointment</h2>
+    <form action="#" method="post">
+        <label for="fname">Your Name:</label>
+        <input type="text" id="fname" name="firstname" placeholder="First Name">
+        <input type="text" id="lname" name="lastname" placeholder="Last Name">
+        <br><br>
+
+        <label for="email">Your E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="example@example.com">
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="(000) 000-0000">
+        <br><br>
+
+        <label>Reason for Appointment:</label><br>
+        <input type="checkbox" id="neuter" name="reason" value="Neuter/Spay">
+        <label for="neuter">Neuter / Spay</label><br>
+        <input type="checkbox" id="vaccination" name="reason" value="Vaccination">
+        <label for="vaccination">Vaccination</label><br>
+        <input type="checkbox" id="cesarian" name="reason" value="Caesarian Section">
+        <label for="cesarian">Caesarian Section</label><br>
+        <input type="checkbox" id="dental" name="reason" value="Dental Surgery">
+        <label for="dental">Dental Surgery</label><br>
+        <input type="checkbox" id="ortho" name="reason" value="Orthopedic Surgery">
+        <label for="ortho">Orthopedic Surgery</label><br>
+        <input type="checkbox" id="general" name="reason" value="General Surgery">
+        <label for="general">General Surgery</label><br>
+        <input type="checkbox" id="dermatology" name="reason" value="Dermatology">
+        <label for="dermatology">Dermatology</label><br>
+        <input type="checkbox" id="generalmed" name="reason" value="General Medicine">
+        <label for="generalmed">General Medicine</label><br>
+        <input type="checkbox" id="other" name="reason" value="Other">
+        <label for="other">Other</label><br><br>
+
+        <label for="date">Appointment Date:</label>
+        <input type="date" id="date" name="appointmentdate">
+        <br><br>
+
+        <label for="comments">Your Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit Form">
+    </form>
+</body>
+</html>
